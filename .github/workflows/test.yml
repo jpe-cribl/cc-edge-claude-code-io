@@ -12,7 +12,7 @@ jobs:
   test:
     # Skip on the template repo itself; consumer repos have is_template: false.
     if: github.event.repository.is_template == false
-    uses: jpe-cribl/.github/.github/workflows/cribl-pack-validate.yml@626dd88c575d768a513473765fbe942b2a65991c # main
+    uses: jpe-cribl/.github/.github/workflows/cribl-pack-validate.yml@1a68f44be06c1549df01b7628819419abea83f54 # main
     with:
       # CHANGE per pack: 'edge' for Cribl Edge packs, 'stream' for Cribl Stream packs.
       pack_type: edge
