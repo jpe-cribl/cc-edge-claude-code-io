@@ -48,7 +48,7 @@ If you find yourself wanting to modify any of the above in a pack repo,
 
 ## Validator Rules (vct-cribl-pack-validator)
 
-Always enforce these — they are non-negotiable per the [validator skill](https://github.com/VisiCore/vct-cribl-pack-validator):
+Always enforce these — they are non-negotiable per the pack validator skill (a private, unpublished repository):
 
 | Rule | What it means |
 | --- | --- |
@@ -105,11 +105,11 @@ For any pack work:
 
 ## When in Doubt
 
-- Read the gold-standard reference pack:
-  [`VisiCore/cc-edge-claude-code-io`](https://github.com/VisiCore/cc-edge-claude-code-io)
+- Read the gold-standard reference pack: this repository
+  (`cc-edge-claude-code-io`)
 - Read Cribl's own test pattern reference:
   [`criblpacks/cribl-palo-alto-networks`](https://github.com/criblpacks/cribl-palo-alto-networks)
-- Read the authoritative ruleset:
-  [`VisiCore/vct-cribl-pack-validator`](https://github.com/VisiCore/vct-cribl-pack-validator)
+- Read the authoritative ruleset: the private pack validator skill
+  (an unpublished repository)
 - Don't add scripts. If you're tempted to write a script, ask first whether a
   Cribl-native or GitHub Action equivalent already exists.
