@@ -2,7 +2,7 @@
   "name": "cc-edge-claude-code-io",
   "version": "0.0.1",
   "minLogStreamVersion": "4.17.0",
-  "author": "VisiCore Tech - CriblPacks@VisiCoreTech.com",
+  "author": "The pack maintainers",
   "description": "Collects Claude Code telemetry from OpenTelemetry and/or session log sources via Cribl Edge. Future dryvist home of the canonical cc-edge-claude-code pack.",
   "displayName": "Claude Code Pack For Edge",
   "tags": {
